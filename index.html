@@ -3,78 +3,568 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#17152f">
-<meta name="description" content="Saiba como solicitar a exclusão da sua conta e dos dados associados ao QUADRAMIX.">
-<title>QUADRAMIX — Exclusão de conta</title>
+<meta name="theme-color" content="#1B56F0">
+<meta name="description" content="Solicite a exclusão da sua conta e dos seus dados no jogo QUADRAMIX (RKS Games / RKS Solution).">
+<title>QUADRAMIX — Exclusão de Conta e Dados</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#24134A;--panel:#31105E;--white:#FFFFFF;--muted:#FFF6E5;--green:#37D67A;--purple:#7138F5;--blue:#2589FF;--pink:#FF4FA3;--yellow:#FFB928}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 10% 10%,#31105E 0,transparent 32%),radial-gradient(circle at 90% 30%,#2589FF 0,transparent 30%),var(--bg);font-family:'Fredoka',system-ui,sans-serif;color:var(--white);line-height:1.65;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:35px 35px;mask-image:linear-gradient(to bottom,#000,transparent 80%)}
-.wrap{width:min(1040px,92%);margin:auto;position:relative}.top{display:flex;justify-content:space-between;align-items:center;padding:25px 0;gap:15px}.brand{font-size:1.65rem;font-weight:700;letter-spacing:.5px}.brand span{background:linear-gradient(90deg,#37D67A,#19D4D4,#2589FF,#7138F5,#FF4FA3,#FFB928);color:transparent;background-clip:text}.nav{display:flex;gap:10px;flex-wrap:wrap}.nav a{color:var(--white);text-decoration:none;padding:9px 14px;border:1px solid #FFFFFF28;border-radius:999px;background:#FFFFFF08;font-size:.95rem}.nav a:hover{border-color:var(--green);transform:translateY(-2px)}
-.hero{padding:58px 0 40px;max-width:800px;animation:rise .7s ease both}.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;background:#37D67A1A;color:var(--green);border:1px solid #37D67A4D;font-size:.9rem;font-weight:600}h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.04;letter-spacing:-1.5px;margin:20px 0}h1 .gradient{background:linear-gradient(100deg,#37D67A,#19D4D4 20%,#2589FF 40%,#7138F5 60%,#FF4FA3 80%,#FFB928);color:transparent;background-clip:text}.lead{font-size:1.2rem;color:var(--muted);max-width:680px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:25px 0 60px}.card{background:linear-gradient(145deg,#31105EED,#24134AED);border:1px solid #FFFFFF19;border-radius:24px;padding:25px;box-shadow:0 20px 55px #0002;transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-4px);border-color:#A94DFF80}.num{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;font-size:1.25rem;font-weight:700;background:linear-gradient(135deg,#7138F5,#FF4FA3);color:#17152f}.card:nth-child(2) .num{background:linear-gradient(135deg,#2589FF,#19D4D4,#37D67A)}.card:nth-child(3) .num{background:linear-gradient(135deg,#FFB928,#FF7043,#FF4FA3)}.card:nth-child(4) .num{background:linear-gradient(135deg,#37D67A,#19D4D4,#2589FF)}h2{font-size:1.45rem;margin:15px 0 8px}p,li{color:var(--muted)}ul{padding-left:22px}li{margin:7px 0}.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(100deg,#37D67A,#19D4D4,#2589FF);color:#24134A;text-decoration:none;font-weight:700;padding:13px 20px;border-radius:14px;margin-top:8px;box-shadow:0 8px 28px #37D67A22;transition:transform .2s}.cta:hover{transform:translateY(-3px)}.note{padding:18px 20px;border-radius:18px;background:#FFB92812;border:1px solid #FFB92855;color:#FFE580;margin:25px 0}.note strong{color:var(--yellow)}.small{font-size:.92rem}.footer{border-top:1px solid #FFFFFF1A;padding:28px 0 40px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted)}.footer a{color:var(--blue)}.spark{position:absolute;width:90px;height:90px;border-radius:30px;right:3%;top:160px;background:linear-gradient(135deg,#7138F599,#FF4FA366);filter:blur(1px);transform:rotate(20deg);animation:float 5s ease-in-out infinite;z-index:-1}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes float{0%,100%{transform:translateY(0) rotate(20deg)}50%{transform:translateY(-15px) rotate(32deg)}}
-@media(max-width:700px){.grid{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}.hero{padding-top:35px}.spark{right:-20px;top:180px;width:60px;height:60px}.card{padding:21px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:root{
+  --ink:#1D1247;
+  --ink-soft:#4B3F72;
+  --white:#FFFFFF;
+  --blue:#1E78FF;
+  --cyan:#15D4E8;
+  --purple:#7B35F5;
+  --pink:#FF3B9A;
+  --orange:#FF7A2F;
+  --yellow:#FFC82C;
+  --green:#29D472;
+  --red:#FF4669;
+  --shadow:0 18px 42px rgba(24,11,64,.22);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:'Fredoka',system-ui,sans-serif;
+  color:var(--ink);
+  line-height:1.65;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(255,200,44,.42) 0%, transparent 34%),
+    radial-gradient(circle at 90% 14%, rgba(255,59,154,.48) 0%, transparent 36%),
+    radial-gradient(circle at 82% 78%, rgba(21,212,232,.40) 0%, transparent 38%),
+    radial-gradient(circle at 10% 85%, rgba(41,212,114,.32) 0%, transparent 36%),
+    linear-gradient(155deg,#185DF2 0%,#5C2CE6 46%,#D9298A 100%);
+  min-height:100vh;
+}
+body:before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  opacity:.14;
+  background-image:radial-gradient(#fff 2px, transparent 2px);
+  background-size:34px 34px;
+}
 
+.wrap{width:min(1040px,92%);margin:auto;position:relative;z-index:1}
 
-.logo-link{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:inherit;min-width:0}
-.logo-img{width:76px;height:76px;object-fit:contain;border-radius:50%;filter:drop-shadow(0 7px 18px #FF4FA355);flex:none}
-.brand-copy{display:flex;flex-direction:column;line-height:1.05}
-.brand-copy strong{font-size:1.5rem;letter-spacing:.3px;background:linear-gradient(90deg,#7BDAFF,#19D4D4,#FF4FA3,#FFB928);color:transparent;background-clip:text}
-.brand-copy small{font-size:.72rem;letter-spacing:2px;text-transform:uppercase;color:#FFF6E5;margin-top:6px}
-.game-pieces{display:flex;align-items:center;justify-content:center;gap:clamp(9px,2.3vw,22px);flex-wrap:wrap;margin:10px 0 34px;padding:17px 20px;border:1px solid #FFFFFF22;border-radius:24px;background:linear-gradient(120deg,#7138F51C,#2589FF18,#FF4FA318,#FFB92818);box-shadow:inset 0 1px #FFFFFF12,0 14px 36px #0002}
-.game-piece{width:43px;height:43px;display:grid;place-items:center;font-size:1.55rem;border-radius:13px;box-shadow:0 7px 0 #180a35,0 10px 20px #0003;transform:rotate(-7deg);animation:pieceFloat 3.8s ease-in-out infinite}
-.game-piece:nth-child(even){transform:rotate(8deg);animation-delay:-1.2s}.piece-blue{background:linear-gradient(145deg,#7BDAFF,#2589FF)}.piece-pink{background:linear-gradient(145deg,#FF83CB,#FF4FA3)}.piece-green{background:linear-gradient(145deg,#19D4D4,#37D67A)}.piece-yellow{background:linear-gradient(145deg,#FFE580,#FFB928)}.piece-purple{background:linear-gradient(145deg,#A94DFF,#7138F5)}.piece-orange{background:linear-gradient(145deg,#FFB928,#FF7043)}
-.game-pieces-label{font-size:.8rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#FFF6E5;opacity:.9;margin-right:4px}
-@keyframes pieceFloat{0%,100%{translate:0 0}50%{translate:0 -5px}}
-@media(max-width:520px){.logo-img{width:60px;height:60px}.brand-copy strong{font-size:1.25rem}.game-pieces{gap:12px;padding:14px}.game-piece{width:36px;height:36px;font-size:1.3rem}}
+/* Topo */
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+  padding:22px 0 12px;
+  flex-wrap:wrap;
+}
+.logo-link{
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+  color:var(--white);
+}
+.logo-img{
+  height:62px;
+  width:auto;
+  max-width:230px;
+  object-fit:contain;
+  filter:drop-shadow(0 8px 18px rgba(29,18,71,.38));
+}
+.tagline{
+  font-size:.74rem;
+  font-weight:600;
+  letter-spacing:1.8px;
+  text-transform:uppercase;
+  color:#FFF7DB;
+  background:rgba(29,18,71,.36);
+  padding:6px 12px;
+  border-radius:999px;
+  border:1.5px solid rgba(255,255,255,.32);
+}
+.nav{display:flex;gap:10px;flex-wrap:wrap}
+.nav a{
+  color:var(--white);
+  text-decoration:none;
+  font-weight:600;
+  padding:9px 16px;
+  border-radius:999px;
+  background:rgba(255,255,255,.16);
+  border:2px solid rgba(255,255,255,.36);
+  backdrop-filter:blur(6px);
+  transition:.18s ease;
+}
+.nav a:hover{
+  transform:translateY(-2px);
+  background:var(--yellow);
+  color:var(--ink);
+  border-color:var(--white);
+}
 
-/* QUADRAMIX official palette: Roxo Quadra, Azul Energia, Rosa Pop,
-   Amarelo Estrela, Laranja Fox, Verde Vitória, Turquesa and Coral. */
+/* Hero colorido */
+.hero{
+  text-align:center;
+  padding:26px 0 28px;
+  color:var(--white);
+}
+.hero-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 16px;
+  border-radius:999px;
+  background:linear-gradient(90deg,var(--yellow),var(--orange));
+  color:var(--ink);
+  font-weight:700;
+  font-size:.92rem;
+  box-shadow:0 6px 0 rgba(122,40,0,.35), 0 12px 24px rgba(0,0,0,.22);
+}
+.hero h1{
+  font-size:clamp(2.2rem,5.8vw,4rem);
+  line-height:1.06;
+  margin:18px auto 12px;
+  max-width:780px;
+  text-shadow:0 5px 0 rgba(29,18,71,.42), 0 14px 28px rgba(29,18,71,.35);
+}
+.hero h1 span{
+  color:var(--yellow);
+}
+.hero p{
+  max-width:700px;
+  margin:0 auto;
+  font-size:1.1rem;
+  color:#FFF9EB;
+}
+.hero-meta{
+  margin-top:14px;
+  font-size:.9rem;
+  color:#FFE9B3;
+  font-weight:500;
+}
+
+/* Faixa decorativa de peças */
+.confetti-strip{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin:0 auto 28px;
+}
+.chip{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  padding:8px 14px;
+  border-radius:16px;
+  color:var(--white);
+  font-weight:700;
+  font-size:.9rem;
+  border:2px solid rgba(255,255,255,.55);
+  box-shadow:0 5px 0 rgba(29,18,71,.30);
+}
+.chip-1{background:linear-gradient(135deg,#25A8FF,#165DF2)}
+.chip-2{background:linear-gradient(135deg,#FF58B0,#E21E79)}
+.chip-3{background:linear-gradient(135deg,#35DF7F,#15A85C)}
+.chip-4{background:linear-gradient(135deg,#FFCB3C,#FF7D27);color:var(--ink)}
+
+/* Cards principais */
+.panel{
+  background:rgba(255,255,255,.95);
+  border-radius:28px;
+  padding:28px;
+  margin-bottom:22px;
+  box-shadow:var(--shadow);
+  border:3px solid rgba(255,255,255,.9);
+  position:relative;
+  overflow:hidden;
+}
+.panel:before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;
+  height:7px;
+  background:linear-gradient(90deg,var(--cyan),var(--blue),var(--purple),var(--pink),var(--orange),var(--yellow),var(--green));
+}
+.panel h2{
+  margin:4px 0 14px;
+  font-size:1.65rem;
+  color:var(--ink);
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+.panel p, .panel li{color:var(--ink-soft)}
+
+/* Passo a passo em 4 cards coloridos */
+.steps-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px;
+  margin-top:16px;
+}
+.step-card{
+  border-radius:22px;
+  padding:20px;
+  color:var(--white);
+  position:relative;
+  box-shadow:0 8px 0 rgba(29,18,71,.18), 0 14px 26px rgba(29,18,71,.14);
+  border:2.5px solid rgba(255,255,255,.65);
+}
+.step-1{background:linear-gradient(145deg,#1F8BFF,#2B45E6)}
+.step-2{background:linear-gradient(145deg,#A23BFF,#6420D9)}
+.step-3{background:linear-gradient(145deg,#FF4FA3,#D91C73)}
+.step-4{background:linear-gradient(145deg,#2CD477,#0E9C66)}
+.step-num{
+  display:inline-grid;
+  place-items:center;
+  width:42px;height:42px;
+  border-radius:14px;
+  background:var(--yellow);
+  color:var(--ink);
+  font-size:1.25rem;
+  font-weight:700;
+  box-shadow:0 4px 0 rgba(122,40,0,.35);
+  margin-bottom:10px;
+}
+.step-card h3{margin:0 0 6px;font-size:1.2rem;color:var(--white)}
+.step-card p{margin:0;color:rgba(255,255,255,.94);font-size:.97rem}
+
+/* Formulário gerador de e-mail */
+.form-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+  margin-top:14px;
+}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1 / -1}
+.field label{
+  font-weight:600;
+  font-size:.95rem;
+  color:var(--ink);
+}
+.field input, .field select, .field textarea{
+  font-family:'Fredoka',system-ui,sans-serif;
+  font-size:1rem;
+  padding:12px 14px;
+  border-radius:14px;
+  border:2px solid #D9D3F5;
+  background:#F8F6FF;
+  color:var(--ink);
+  outline:none;
+  transition:.16s ease;
+}
+.field input:focus, .field select:focus, .field textarea:focus{
+  border-color:var(--purple);
+  background:var(--white);
+  box-shadow:0 0 0 4px rgba(123,53,245,.15);
+}
+.btn-row{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:16px;
+}
+.btn{
+  appearance:none;
+  border:none;
+  cursor:pointer;
+  font-family:'Fredoka',system-ui,sans-serif;
+  font-size:1.02rem;
+  font-weight:700;
+  padding:14px 22px;
+  border-radius:16px;
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  transition:.15s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(2px)}
+.btn-primary{
+  background:linear-gradient(180deg,#FF65B3,#E01E7A);
+  color:var(--white);
+  box-shadow:0 5px 0 #8E0C4A, 0 10px 22px rgba(224,30,122,.32);
+}
+.btn-secondary{
+  background:linear-gradient(180deg,#2DD4FF,#1A73F7);
+  color:var(--white);
+  box-shadow:0 5px 0 #0E3FA6, 0 10px 22px rgba(26,115,247,.26);
+}
+.btn-green{
+  background:linear-gradient(180deg,#44E88B,#1AB661);
+  color:var(--ink);
+  box-shadow:0 5px 0 #0D733B;
+}
+.copy-feedback{
+  margin-top:10px;
+  font-weight:600;
+  color:#0E8B4A;
+  min-height:24px;
+}
+
+/* Grade comparativa: excluído x mantido */
+.split-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+}
+.box-delete{
+  background:linear-gradient(160deg,#FFF1F7,#FFE4F0);
+  border:2px solid #FF8AC2;
+  border-radius:22px;
+  padding:20px;
+}
+.box-delete h3{margin:0 0 10px;color:#B3125E;font-size:1.22rem}
+.box-keep{
+  background:linear-gradient(160deg,#EEF7FF,#E2F1FF);
+  border:2px solid #75C4FF;
+  border-radius:22px;
+  padding:20px;
+}
+.box-keep h3{margin:0 0 10px;color:#0F48A8;font-size:1.22rem}
+.box-delete ul, .box-keep ul{margin:0;padding-left:20px}
+.box-delete li, .box-keep li{margin:7px 0;color:var(--ink)}
+
+/* Aviso convidado */
+.guest-banner{
+  border-radius:22px;
+  padding:20px 22px;
+  background:linear-gradient(120deg,#FFF5CC,#FFE29A);
+  border:2.5px solid #FFB81C;
+  color:#4A2A00;
+}
+.guest-banner strong{color:#8C3D00}
+
+/* Rodapé */
+.footer{
+  color:#FFF9EB;
+  padding:20px 0 42px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:14px;
+  flex-wrap:wrap;
+  font-size:.95rem;
+}
+.footer a{color:var(--yellow);font-weight:600;text-decoration:none}
+.footer a:hover{text-decoration:underline}
+
+@media(max-width:760px){
+  .steps-grid,.form-grid,.split-grid{grid-template-columns:1fr}
+  .panel{padding:20px}
+  .logo-img{height:50px;max-width:185px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
 </style>
 </head>
 <body>
-<header class="wrap top">
-  <a class="logo-link" href="./" aria-label="QUADRAMIX página inicial"><img class="logo-img" src="icon_quadramix_ofc.png" alt="Logo oficial do QUADRAMIX"><span class="brand-copy"><strong>QUADRAMIX</strong><small>Jogue • Desafie • Vença</small></span></a>
-  <nav class="nav" aria-label="Navegação principal"><a href="politica-de-privacidade.html">Privacidade</a><a href="#solicitar">Solicitar exclusão</a></nav>
+<header class="wrap topbar">
+  <a class="logo-link" href="./" aria-label="QUADRAMIX página inicial">
+    <img class="logo-img" src="icon_quadramix_ofc.png" alt="Logo oficial QUADRAMIX">
+    <span class="tagline">Jogue • Desafie • Vença</span>
+  </a>
+  <nav class="nav" aria-label="Navegação principal">
+    <a href="privacidade.html">Política de Privacidade</a>
+    <a href="#solicitar">Solicitar Exclusão</a>
+    <a href="#contato">Suporte</a>
+  </nav>
 </header>
+
 <main class="wrap">
-  <div class="spark" aria-hidden="true"></div>
   <section class="hero">
-    <span class="pill">✦ Seus dados, suas escolhas</span>
-    <h1>Uma nova fase.<br><span class="gradient">Você no controle.</span></h1>
-    <p class="lead">Nesta página você encontra como solicitar a exclusão da sua conta QUADRIX e dos dados pessoais associados a ela.</p>
+    <span class="hero-badge">✦ Controle Total dos Seus Dados</span>
+    <h1>Como Solicitar a <span>Exclusão da Conta</span></h1>
+    <p>No <strong>QUADRAMIX</strong> (RKS Games / RKS Solution), você decide sobre seus dados. Siga o passo a passo abaixo para pedir a exclusão definitiva da sua conta online e das informações associadas.</p>
+    <p class="hero-meta">Aplicativo: QUADRAMIX (<code>com.quadramix.game</code>) • Prazo de atendimento: até 30 dias corridos</p>
   </section>
-  <div class="game-pieces" aria-label="Peças coloridas do jogo QUADRAMIX">
-    <span class="game-pieces-label">Peças do jogo</span>
-    <span class="game-piece piece-blue" aria-label="peça azul">💎</span>
-    <span class="game-piece piece-pink" aria-label="peça rosa">◆</span>
-    <span class="game-piece piece-green" aria-label="peça verde">💚</span>
-    <span class="game-piece piece-yellow" aria-label="estrela amarela">★</span>
-    <span class="game-piece piece-purple" aria-label="peça roxa">🔷</span>
-    <span class="game-piece piece-orange" aria-label="peça laranja">⚡</span>
-    <span class="game-piece piece-blue" aria-label="peça turquesa">✦</span>
+
+  <div class="confetti-strip" aria-hidden="true">
+    <span class="chip chip-1">1. Identifique sua conta</span>
+    <span class="chip chip-2">2. Envie o pedido</span>
+    <span class="chip chip-3">3. Confirme a titularidade</span>
+    <span class="chip chip-4">4. Exclusão concluída</span>
   </div>
 
-  <section class="grid" aria-label="Como solicitar a exclusão">
-    <article class="card"><div class="num">1</div><h2>Envie sua solicitação</h2><p>Entre em contato pelo canal oficial abaixo. Use o mesmo e-mail associado à conta, se houver, e informe que deseja excluir sua conta QUADRIX.</p><a class="cta" href="mailto:SUBSTITUA-PELO-EMAIL-DE-SUPORTE?subject=Solicita%C3%A7%C3%A3o%20de%20exclus%C3%A3o%20de%20conta%20QUADRIX">✉ Solicitar exclusão</a></article>
-    <article class="card"><div class="num">2</div><h2>Confirmação segura</h2><p>Podemos pedir informações razoáveis para confirmar que a solicitação pertence ao titular da conta. Não envie sua senha ou códigos de autenticação.</p></article>
-    <article class="card"><div class="num">3</div><h2>O que será excluído?</h2><p>Após a validação, os dados vinculados à conta serão excluídos, conforme os recursos utilizados pelo app e as obrigações legais aplicáveis. Personalize esta descrição para listar os dados realmente armazenados pelo QUADRIX.</p></article>
-    <article class="card"><div class="num">4</div><h2>Prazo e retenção</h2><p>Informe aqui o prazo real de processamento da solicitação e quais dados, se houver, precisam ser mantidos temporariamente por motivos legais, de segurança ou prevenção a fraudes, incluindo o período de retenção.</p></article>
+  <!-- PASSO A PASSO -->
+  <section class="panel" id="passo-a-passo">
+    <h2>📋 Passo a passo para excluir sua conta</h2>
+    <p>O processo é simples, transparente e protegido contra exclusões acidentais ou pedidos feitos por terceiros:</p>
+    <div class="steps-grid">
+      <article class="step-card step-1">
+        <div class="step-num">1</div>
+        <h3>Separe os dados da sua conta</h3>
+        <p>Tenha em mãos o <strong>e-mail cadastrado</strong> no QUADRAMIX (ou o nome de usuário do Google Play Games), seu <strong>apelido no jogo</strong> e, se possível, o código <strong>UID</strong> exibido na tela <em>Perfil do Jogador</em>.</p>
+      </article>
+
+      <article class="step-card step-2">
+        <div class="step-num">2</div>
+        <h3>Envie a solicitação oficial</h3>
+        <p>Preencha o formulário abaixo para abrir seu aplicativo de e-mail com a mensagem pronta para <strong>contato@rkssolution.com.br</strong> (ou copie o texto modelo e envie manualmente).</p>
+      </article>
+
+      <article class="step-card step-3">
+        <div class="step-num">3</div>
+        <h3>Confirmação de segurança</h3>
+        <p>Para proteger sua conta, nossa equipe verifica se a solicitação foi enviada pelo mesmo e-mail vinculado à conta. Caso necessário, responderemos pedindo uma confirmação simples.</p>
+      </article>
+
+      <article class="step-card step-4">
+        <div class="step-num">4</div>
+        <h3>Remoção definitiva em até 30 dias</h3>
+        <p>Após a confirmação, removemos definitivamente sua conta no Firebase Authentication e os dados vinculados no Firebase Realtime Database, enviando um e-mail avisando a conclusão.</p>
+      </article>
+    </div>
   </section>
-  <section class="card" id="solicitar">
-    <h2>Quer solicitar a exclusão?</h2>
-    <p>Use o botão abaixo para abrir um e-mail com o assunto preenchido. Substitua o endereço de exemplo pelo e-mail oficial de suporte antes de publicar esta página.</p>
-    <a class="cta" href="mailto:SUBSTITUA-PELO-EMAIL-DE-SUPORTE?subject=Solicita%C3%A7%C3%A3o%20de%20exclus%C3%A3o%20de%20conta%20QUADRIX">Enviar solicitação por e-mail ↗</a>
-    <div class="note"><strong>Antes de publicar:</strong> edite o endereço de e-mail, descreva os dados realmente excluídos ou retidos e defina o prazo de atendimento. Não publique a página com os textos de exemplo.</div>
-    <p class="small">Para saber como os dados são tratados, leia nossa <a href="politica-de-privacidade.html" style="color:var(--blue)">Política de Privacidade</a>.</p>
+
+  <!-- FORMULÁRIO INTERATIVO -->
+  <section class="panel" id="solicitar">
+    <h2>✉️ Gerar solicitação de exclusão agora</h2>
+    <p>Preencha os campos abaixo para montar automaticamente o e-mail de solicitação para <strong>contato@rkssolution.com.br</strong>. Nenhuma informação desta página é armazenada em servidor web — o pedido é enviado diretamente do seu próprio e-mail.</p>
+
+    <form id="deleteForm" onsubmit="return openMailClient(event)">
+      <div class="form-grid">
+        <div class="field">
+          <label for="email">E-mail da conta QUADRAMIX *</label>
+          <input id="email" type="email" required placeholder="seuemail@exemplo.com">
+        </div>
+        <div class="field">
+          <label for="nickname">Apelido no jogo *</label>
+          <input id="nickname" type="text" required placeholder="Ex.: KarinaPro">
+        </div>
+        <div class="field">
+          <label for="loginType">Tipo de login utilizado</label>
+          <select id="loginType">
+            <option value="E-mail e senha">E-mail e senha</option>
+            <option value="Google Play Games">Google Play Games</option>
+            <option value="Conta Anônima Online">Conta Anônima Online</option>
+            <option value="Não tenho certeza">Não tenho certeza</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="uid">UID da conta (opcional — visto no Perfil)</label>
+          <input id="uid" type="text" placeholder="Ex.: aB3x9K2m...">
+        </div>
+        <div class="field full">
+          <label for="notes">Observações adicionais (opcional)</label>
+          <textarea id="notes" rows="3" placeholder="Se desejar, informe detalhes adicionais sobre a conta ou dúvida."></textarea>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn-primary" type="submit">🚀 Abrir e-mail pronto para enviar</button>
+        <button class="btn btn-secondary" type="button" onclick="copyRequestTemplate()">📋 Copiar texto da solicitação</button>
+      </div>
+      <div id="copyFeedback" class="copy-feedback" role="status" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <!-- O QUE É EXCLUÍDO X O QUE PODE SER MANTIDO -->
+  <section class="panel" id="dados">
+    <h2>🔍 O que acontece com seus dados</h2>
+    <div class="split-grid">
+      <div class="box-delete">
+        <h3>🗑️ Dados excluídos permanentemente</h3>
+        <ul>
+          <li><strong>Conta de autenticação:</strong> e-mail, credenciais e UID no Firebase Authentication (incluindo vínculos com Google Play Games ou sessão anônima).</li>
+          <li><strong>Perfil público e privado:</strong> apelido, personagem/avatar, estatísticas competitivas e índice criptográfico (hash SHA-256) de busca por e-mail.</li>
+          <li><strong>Backup na nuvem:</strong> cópia de segurança do seu progresso (recordes, partidas, estrelas, evolução de personagens e contornos).</li>
+          <li><strong>Social e competitivo:</strong> lista de amigos, pedidos de amizade, status de presença online, histórico competitivo, participações em rankings e submissões de Desafios Globais/Temporadas.</li>
+        </ul>
+      </div>
+
+      <div class="box-keep">
+        <h3>ℹ️ Dados locais ou retidos por obrigação</h3>
+        <ul>
+          <li><strong>Progresso offline no celular (Room):</strong> salvo apenas no seu aparelho. Para apagar imediatamente, limpe os dados do app ou desinstale o QUADRAMIX no Android.</li>
+          <li><strong>Compras no Google Play Billing:</strong> o Google Play pode manter comprovantes fiscais e histórico de transações na sua conta Google, conforme obrigações legais e políticas da Google.</li>
+          <li><strong>Registros mínimos de segurança/lei:</strong> registros técnicos estritamente exigidos por lei ou prevenção a fraudes podem ser mantidos pelo prazo legal mínimo, sem qualquer uso comercial.</li>
+          <li><strong>Ação irreversível:</strong> após a exclusão, não é possível recuperar o nível, recordes na nuvem, amigos ou posição em rankings da conta removida.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONVIDADO OFFLINE -->
+  <section class="panel">
+    <div class="guest-banner">
+      <strong>Jogou apenas como Convidado offline (sem criar conta)?</strong><br>
+      Se você nunca cadastrou e-mail nem vinculou sua conta ao Google Play Games, seus dados ficam salvos apenas localmente no seu celular. Basta acessar <em>Configurações do Android → Aplicativos → QUADRAMIX → Armazenamento → Limpar dados</em> ou desinstalar o aplicativo para remover tudo imediatamente.
+    </div>
+  </section>
+
+  <!-- CONTATO DIRETO -->
+  <section class="panel" id="contato">
+    <h2>💬 Precisa de ajuda?</h2>
+    <p>Se preferir, envie um e-mail direto para nossa equipe de privacidade e suporte informando o assunto <strong>"Exclusão de Conta - QUADRAMIX"</strong>:</p>
+    <p><strong>E-mail oficial:</strong> <a href="mailto:contato@rkssolution.com.br" style="color:#1E78FF;font-weight:700">contato@rkssolution.com.br</a></p>
+    <div class="btn-row">
+      <a class="btn btn-green" href="mailto:contato@rkssolution.com.br?subject=Exclus%C3%A3o%20de%20Conta%20-%20QUADRAMIX">Enviar e-mail direto ↗</a>
+      <a class="btn btn-secondary" href="privacidade.html">← Voltar à Política de Privacidade</a>
+    </div>
   </section>
 </main>
-<footer class="wrap footer"><span>© <span id="year">2026</span> QUADRIX</span><span>Feito para jogar. Criado para respeitar você. ✦</span></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+
+<footer class="wrap footer">
+  <span>© <span id="year">2026</span> QUADRAMIX • RKS Games (RKS Solution)</span>
+  <span><a href="privacidade.html">Política de Privacidade</a> • <a href="mailto:contato@rkssolution.com.br">contato@rkssolution.com.br</a></span>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+function buildMessageBody() {
+  const email = document.getElementById('email').value.trim() || '[INFORME SEU E-MAIL]';
+  const nick = document.getElementById('nickname').value.trim() || '[INFORME SEU APELIDO]';
+  const loginType = document.getElementById('loginType').value;
+  const uid = document.getElementById('uid').value.trim() || 'Não informado';
+  const notes = document.getElementById('notes').value.trim() || 'Nenhuma';
+
+  return [
+    'Olá equipe QUADRAMIX (RKS Games),',
+    '',
+    'Solicito a exclusão definitiva da minha conta e dos dados pessoais associados no aplicativo QUADRAMIX (com.quadramix.game).',
+    '',
+    '• E-mail da conta: ' + email,
+    '• Apelido no jogo: ' + nick,
+    '• Tipo de login: ' + loginType,
+    '• UID da conta: ' + uid,
+    '• Observações: ' + notes,
+    '',
+    'Estou ciente de que a exclusão da conta online é permanente e irreversível.'
+  ].join('\n');
+}
+
+function openMailClient(event) {
+  event.preventDefault();
+  const subject = encodeURIComponent('Exclusão de Conta - QUADRAMIX');
+  const body = encodeURIComponent(buildMessageBody());
+  window.location.href = 'mailto:contato@rkssolution.com.br?subject=' + subject + '&body=' + body;
+  document.getElementById('copyFeedback').textContent = 'Abrindo seu aplicativo de e-mail com a solicitação pronta...';
+  return false;
+}
+
+function copyRequestTemplate() {
+  const text = 'Para: contato@rkssolution.com.br\nAssunto: Exclusão de Conta - QUADRAMIX\n\n' + buildMessageBody();
+  const feedback = document.getElementById('copyFeedback');
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function() {
+      feedback.textContent = 'Texto da solicitação copiado! Agora basta colar no seu e-mail e enviar para contato@rkssolution.com.br.';
+    }).catch(function() {
+      feedback.textContent = 'Não foi possível copiar automaticamente. Use o botão "Abrir e-mail pronto para enviar".';
+    });
+  } else {
+    feedback.textContent = 'Envie um e-mail para contato@rkssolution.com.br com o assunto "Exclusão de Conta - QUADRAMIX".';
+  }
+}
+</script>
 </body>
 </html>
